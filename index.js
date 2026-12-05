@@ -8,10 +8,11 @@ import { checkCard } from './lib/check.mjs';
 import { formatText } from './lib/format.mjs';
 import { auditCatalog } from './lib/audit.mjs';
 import { saveStylePack } from './lib/pack.mjs';
+import { auditForWeb } from './lib/web.mjs';
 
 export const name = 'chao-card-style';
-export const inject = ['tools', 'skills'];
-export const PLUGIN_VERSION = '0.3.1';
+export const inject = ['tools', 'skills', 'webServer'];
+export const PLUGIN_VERSION = '0.4.0';
 
 const text = {
   schema: { type: 'string' },
@@ -37,6 +38,32 @@ const skillProvider = {
 };
 
 export function apply(ctx) {
+  const PREFIX = '/chao-card-style/api';
+  const sendJson = (response, status, body) => {
+    response.writeHead(status, { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' });
+    response.end(JSON.stringify(body));
+  };
+  ctx.effect(() => ctx.webServer.register({
+    kind: 'exact',
+    path: PREFIX + '/health',
+    handler: (_request, response) => sendJson(response, 200, { ok: true, version: PLUGIN_VERSION })
+  }));
+  ctx.effect(() => ctx.webServer.register({
+    kind: 'exact',
+    path: PREFIX + '/audit',
+    handler: async (request, response) => {
+      try {
+        const url = new URL(request.url ?? PREFIX, 'http://localhost');
+        const author = (url.searchParams.get('author') ?? '').trim();
+        const limit = Math.min(350, Math.max(1, Number(url.searchParams.get('limit')) || 300));
+        const result = await auditForWeb({ author, limit });
+        sendJson(response, result.ok ? 200 : 500, result);
+      } catch (error) {
+        sendJson(response, 500, { ok: false, error: String(error?.message ?? error) });
+      }
+    }
+  }));
+
   ctx.skills.registerProvider(() => skillProvider);
 
   ctx.tools.register(defineTool({
