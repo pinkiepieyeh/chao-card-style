@@ -1,0 +1,49 @@
+{
+  "name": "dsh-plugin-chao-card-style",
+  "version": "0.1.0",
+  "description": "《巢战》卡牌文案规范（K语言简化版）：审计、格式化、打包改卡，适配 dsh-plugin-chao-cards。",
+  "type": "module",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "lib",
+    "skills"
+  ],
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "chao",
+    "card",
+    "style"
+  ],
+  "author": "pinkiepieyeh",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pinkiepieyeh/chao-card-style.git"
+  },
+  "homepage": "https://github.com/pinkiepieyeh/chao-card-style",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": "*",
+    "@deepseek-ai/dsh-skill": "*",
+    "dsh-plugin-chao-cards": ">=0.15.0"
+  },
+  "peerDependenciesMeta": {
+    "dsh-plugin-chao-cards": {
+      "optional": true
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.0-rc.2 <0.3.0 || >=0.2.1-rc.0 <0.3.0 || >=0.2.2-rc.1 <0.3.0"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
