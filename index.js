@@ -11,7 +11,7 @@ import { saveStylePack } from './lib/pack.mjs';
 
 export const name = 'chao-card-style';
 export const inject = ['tools', 'skills'];
-export const PLUGIN_VERSION = '0.1.1';
+export const PLUGIN_VERSION = '0.2.0';
 
 const text = {
   schema: { type: 'string' },
