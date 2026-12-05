@@ -4,8 +4,8 @@
 
 - 词条单独一行，只写名称和层数。
 - 指令不写“使用时：”，直接写效果。
-- 发动时选目标写“以1个…为对象；”，结算时选写“选1个…”。
-- 代价与效果用“；”分开，条件用“若…，则…”。
+- 目标统一写“所选…”或“选…”；不写“以…为对象”。
+- 多个效果用“；”连接，条件用“若…，则…”。
 - 术语统一：资源（不用指挥点）、费用/行动费（不用 k）、牌库（不用卡组）、阵亡（不用死亡）、失去词条（不用移除）、+1/+1（不用加1加1）。
 
 ## 安装
@@ -13,7 +13,7 @@
 需要 DSH Desktop、`dsh-plugin-chao-cards` 0.15.0 或更新版本。
 
 ```powershell
-dsh plugin --profile desktop add "https://github.com/pinkiepieyeh/chao-card-style/releases/download/v0.1.0/dsh-plugin-chao-card-style-0.1.0.tgz"
+dsh plugin --profile desktop add "https://github.com/pinkiepieyeh/chao-card-style/releases/download/v0.1.1/dsh-plugin-chao-card-style-0.1.1.tgz"
 ```
 
 安装后完全退出 DSH Desktop 再打开。
@@ -49,6 +49,10 @@ dsh plugin --profile desktop add "https://github.com/pinkiepieyeh/chao-card-styl
 - 语义改写（比如“触发山地”→“若己方山地单位≥3…”）需要人按规范写；插件负责发现和兜底，不会擅自改效果。
 - 引擎自动文本会漏筛选条件（罪孽、目标词条、兵种、阵营），所以不能直接把 `display_text` 删掉交给引擎。
 - 检查是启发式的：warning 需要人工确认，error 是明确的规范/事实冲突。
+
+## 说明书
+
+完整说明书见 [`docs/说明书.md`](docs/说明书.md)，也可以在 release 里下载 DOCX。
 
 ## 开发
 
