@@ -13,7 +13,7 @@
 需要 DSH Desktop、`dsh-plugin-chao-cards` 0.15.0 或更新版本。
 
 ```powershell
-dsh plugin --profile desktop add "https://github.com/pinkiepieyeh/chao-card-style/releases/download/v0.3.1/dsh-plugin-chao-card-style-0.3.1.tgz"
+dsh plugin --profile desktop add "https://github.com/pinkiepieyeh/chao-card-style/releases/download/v0.4.0/dsh-plugin-chao-card-style-0.4.0.tgz"
 ```
 
 安装后完全退出 DSH Desktop 再打开。
@@ -53,6 +53,17 @@ dsh plugin --profile desktop add "https://github.com/pinkiepieyeh/chao-card-styl
 ## 说明书
 
 完整说明书见 [`docs/说明书.md`](docs/说明书.md)，也可以在 release 里下载 DOCX。
+
+## 网页版（点一下检查）
+
+安装并重启 DSH 后，左侧栏会出现「文案检查」图标：
+
+- 点「检查」：默认查全库
+- 输入作者后点「检查」，或点「只看我的」：只查某个作者
+- 展开卡片：看每条 error/warning 和修正建议
+- 点「复制建议文案」：复制安全格式化后的文本（语义问题仍要人工确认）
+
+面板读的是线上 `data/catalog.json`，缓存 5 分钟；服务端接口是 `/chao-card-style/api/audit`。
 
 ## 开发
 
