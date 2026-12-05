@@ -1,15 +1,17 @@
 {
   "name": "dsh-plugin-chao-card-style",
-  "version": "0.3.1",
+  "version": "0.4.0",
   "description": "《巢战》卡牌文案规范（K语言简化版）：审计、格式化、打包改卡，适配 dsh-plugin-chao-cards。",
   "type": "module",
   "main": "index.js",
   "files": [
     "index.js",
+    "client.js",
     "cordis.patch.yml",
     "lib",
     "skills",
-    "docs"
+    "docs",
+    "locale/*.json"
   ],
   "keywords": [
     "dsh",
@@ -29,6 +31,13 @@
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar-right"
+      ]
     }
   },
   "peerDependencies": {
@@ -46,5 +55,10 @@
   },
   "scripts": {
     "test": "node --test"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json"
   }
 }
