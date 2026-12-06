@@ -13,7 +13,7 @@ import { LEXICON, lexiconSection } from './lib/lexicon.mjs';
 
 export const name = 'chao-card-style';
 export const inject = ['tools', 'skills', 'webServer'];
-export const PLUGIN_VERSION = '0.5.0';
+export const PLUGIN_VERSION = '0.6.0';
 
 const text = {
   schema: { type: 'string' },
