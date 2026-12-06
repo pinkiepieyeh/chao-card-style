@@ -9,10 +9,11 @@ import { formatText } from './lib/format.mjs';
 import { auditCatalog } from './lib/audit.mjs';
 import { saveStylePack } from './lib/pack.mjs';
 import { auditForWeb } from './lib/web.mjs';
+import { LEXICON, lexiconSection } from './lib/lexicon.mjs';
 
 export const name = 'chao-card-style';
 export const inject = ['tools', 'skills', 'webServer'];
-export const PLUGIN_VERSION = '0.4.0';
+export const PLUGIN_VERSION = '0.5.0';
 
 const text = {
   schema: { type: 'string' },
@@ -65,6 +66,20 @@ export function apply(ctx) {
   }));
 
   ctx.skills.registerProvider(() => skillProvider);
+
+
+  ctx.tools.register(defineTool({
+    name: 'chao_style_types',
+    description: '读取语言类型清单：triggers/targets/effects/conditions/durations/terms/kards_phrases/engine_ops/line_prefixes。',
+    parameters: { section: { type: 'string', description: '分组名，省略返回全部' } },
+    output: text,
+    async execute(args) {
+      const section = args.section ?? 'all';
+      const data = lexiconSection(section);
+      if (!data) return json({ ok: false, error: '未知分组', sections: Object.keys(LEXICON) });
+      return json(data);
+    }
+  }));
 
   ctx.tools.register(defineTool({
     name: 'chao_style_guide',
