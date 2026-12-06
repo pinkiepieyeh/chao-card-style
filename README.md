@@ -13,7 +13,7 @@
 需要 DSH Desktop、`dsh-plugin-chao-cards` 0.15.0 或更新版本。
 
 ```powershell
-dsh plugin --profile desktop add "https://github.com/pinkiepieyeh/chao-card-style/releases/download/v0.6.1/dsh-plugin-chao-card-style-0.6.1.tgz"
+dsh plugin --profile desktop add "https://github.com/pinkiepieyeh/chao-card-style/releases/download/v0.6.2/dsh-plugin-chao-card-style-0.6.2.tgz"
 ```
 
 安装后完全退出 DSH Desktop 再打开。
