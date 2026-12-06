@@ -13,7 +13,7 @@
 需要 DSH Desktop、`dsh-plugin-chao-cards` 0.15.0 或更新版本。
 
 ```powershell
-dsh plugin --profile desktop add "https://github.com/pinkiepieyeh/chao-card-style/releases/download/v0.5.0/dsh-plugin-chao-card-style-0.5.0.tgz"
+dsh plugin --profile desktop add "https://github.com/pinkiepieyeh/chao-card-style/releases/download/v0.6.0/dsh-plugin-chao-card-style-0.6.0.tgz"
 ```
 
 安装后完全退出 DSH Desktop 再打开。
@@ -28,6 +28,12 @@ dsh plugin --profile desktop add "https://github.com/pinkiepieyeh/chao-card-styl
 | `chao_style_format` | 安全格式化：词条行、牌组→牌库、指挥点→资源、加1加1→+1/+1、死亡→阵亡、一回合一次→（1回合1次） |
 | `chao_style_audit` | 批量审计卡库，可按作者过滤 |
 | `chao_style_pack` | 把改好的 `display_text` 打成 chao-cards 卡包（1 至 20 张），返回 folder、pack_file 和可交给 `chao_submit_pack` 的 cards |
+
+## 单位和目标
+
+- 只打单位写“1个敌方单位”，不要写“敌方目标”。
+- 能打总部写“1个敌方单位或敌方总部”。
+- 卡牌写“1张卡牌”，总部不是单位。
 
 ## 工作流
 
