@@ -1,0 +1,928 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-06T04:07:21.306Z",
+  "corpus": {
+    "catalog_cards": 344,
+    "kards_cards": 9,
+    "user_variants": 15,
+    "texts": 356
+  },
+  "line_prefixes": [
+    [
+      "部署",
+      57
+    ],
+    [
+      "阵亡",
+      28
+    ],
+    [
+      "己方回合开始",
+      14
+    ],
+    [
+      "抉择",
+      10
+    ],
+    [
+      "在场期间",
+      8
+    ],
+    [
+      "本局游戏",
+      6
+    ],
+    [
+      "己方回合结束",
+      5
+    ],
+    [
+      "召唤后",
+      5
+    ],
+    [
+      "3回合后",
+      5
+    ],
+    [
+      "攻击后",
+      4
+    ],
+    [
+      "行动后",
+      3
+    ],
+    [
+      "获得充能后",
+      3
+    ],
+    [
+      "主动（1回合1次）",
+      2
+    ],
+    [
+      "亡计",
+      2
+    ],
+    [
+      "对方部署单位后",
+      2
+    ],
+    [
+      "己方部署其他单位后",
+      2
+    ],
+    [
+      "部署时",
+      2
+    ],
+    [
+      "敌方单位阵亡时",
+      2
+    ],
+    [
+      "主动攻击后",
+      2
+    ],
+    [
+      "对方回合开始",
+      2
+    ],
+    [
+      "其他友方单位阵亡后",
+      2
+    ],
+    [
+      "每次己方部署单位后",
+      1
+    ],
+    [
+      "下一次己方部署单位后",
+      1
+    ],
+    [
+      "使用后",
+      1
+    ],
+    [
+      "主动攻击时",
+      1
+    ],
+    [
+      "对敌方总部主动攻击",
+      1
+    ],
+    [
+      "对方单位主动移动到前线后",
+      1
+    ],
+    [
+      "若所选单位是空军，开发",
+      1
+    ],
+    [
+      "受伤后，仅9次",
+      1
+    ],
+    [
+      "受到主动攻击时",
+      1
+    ],
+    [
+      "敌方单位阵亡后（1回合1次）",
+      1
+    ],
+    [
+      "选友方步兵",
+      1
+    ],
+    [
+      "己方反制结算后",
+      1
+    ],
+    [
+      "主动（一回合最多1次）",
+      1
+    ],
+    [
+      "对方攻击己方总部时",
+      1
+    ],
+    [
+      "移动后",
+      1
+    ],
+    [
+      "己方因效果获得资源槽后",
+      1
+    ],
+    [
+      "主动（每回合最多1次）",
+      1
+    ],
+    [
+      "重复敌方在场单位数次",
+      1
+    ],
+    [
+      "友方单位阵亡时",
+      1
+    ]
+  ],
+  "triggers": [
+    {
+      "canonical": "部署后",
+      "variants": [
+        "部署：",
+        "部署时：",
+        "登场时：",
+        "部署后："
+      ]
+    },
+    {
+      "canonical": "召唤后",
+      "variants": [
+        "召唤时：",
+        "被召唤时：",
+        "召唤后："
+      ]
+    },
+    {
+      "canonical": "阵亡后",
+      "variants": [
+        "阵亡：",
+        "阵亡时：",
+        "死亡：",
+        "阵亡后："
+      ]
+    },
+    {
+      "canonical": "主动攻击后",
+      "variants": [
+        "攻击后：",
+        "主动攻击后：",
+        "对战…后"
+      ]
+    },
+    {
+      "canonical": "主动攻击前",
+      "variants": [
+        "攻击时：",
+        "主动攻击时："
+      ]
+    },
+    {
+      "canonical": "受到攻击后",
+      "variants": [
+        "被攻击后：",
+        "受到攻击后："
+      ]
+    },
+    {
+      "canonical": "己方回合开始后",
+      "variants": [
+        "回合开始时：",
+        "己方回合开始：",
+        "己方回合开始后："
+      ]
+    },
+    {
+      "canonical": "己方回合结束后",
+      "variants": [
+        "回合结束时：",
+        "己方回合结束：",
+        "己方回合结束后："
+      ]
+    },
+    {
+      "canonical": "对方回合结束后",
+      "variants": [
+        "对方回合结束：",
+        "对方回合结束后："
+      ]
+    },
+    {
+      "canonical": "在场期间",
+      "variants": [
+        "在场期间：",
+        "持续：",
+        "光环："
+      ]
+    },
+    {
+      "canonical": "主动",
+      "variants": [
+        "主动技能：",
+        "主动（1回合1次）："
+      ]
+    },
+    {
+      "canonical": "本局游戏",
+      "variants": [
+        "本局游戏：",
+        "全局："
+      ]
+    },
+    {
+      "canonical": "每回合首次",
+      "variants": [
+        "一回合一次",
+        "每回合首次",
+        "每个友方回合首次"
+      ]
+    },
+    {
+      "canonical": "反制触发前",
+      "variants": [
+        "触发：",
+        "反制：",
+        "触发前（结算前）："
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "canonical": "以1个敌方单位为对象才能发动",
+      "variants": [
+        "所选敌方单位",
+        "选择1个敌方单位",
+        "指向",
+        "1个敌方目标"
+      ]
+    },
+    {
+      "canonical": "随机1个敌方单位",
+      "variants": [
+        "随机",
+        "随机选择",
+        "随机对一个敌方目标"
+      ]
+    },
+    {
+      "canonical": "所有敌方单位",
+      "variants": [
+        "所有敌方单位",
+        "全体敌方单位"
+      ]
+    },
+    {
+      "canonical": "己方总部 / 敌方总部",
+      "variants": [
+        "己方总部",
+        "友方总部",
+        "敌方总部"
+      ]
+    },
+    {
+      "canonical": "相邻单位",
+      "variants": [
+        "相邻",
+        "左右相邻"
+      ]
+    },
+    {
+      "canonical": "被守护的友方单位",
+      "variants": [
+        "被守护目标",
+        "被守护单位"
+      ]
+    },
+    {
+      "canonical": "1个友方单位",
+      "variants": [
+        "所选友方单位",
+        "选择1个友方单位"
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "canonical": "造成X点伤害",
+      "variants": [
+        "造成X伤害",
+        "打X",
+        "X伤",
+        "受到X点伤害"
+      ]
+    },
+    {
+      "canonical": "消灭",
+      "variants": [
+        "消灭",
+        "杀死",
+        "破坏"
+      ]
+    },
+    {
+      "canonical": "移除",
+      "variants": [
+        "移除",
+        "除外",
+        "移出对局"
+      ]
+    },
+    {
+      "canonical": "返回手牌",
+      "variants": [
+        "返回手牌",
+        "回手",
+        "回到手牌"
+      ]
+    },
+    {
+      "canonical": "抽X张牌",
+      "variants": [
+        "抽X张牌",
+        "抽X",
+        "摸X"
+      ]
+    },
+    {
+      "canonical": "弃X张手牌",
+      "variants": [
+        "弃X张手牌",
+        "弃置",
+        "丢弃"
+      ]
+    },
+    {
+      "canonical": "获得X点资源",
+      "variants": [
+        "获得X点资源",
+        "加X临时指挥点",
+        "获得X点可超出资源槽的资源"
+      ]
+    },
+    {
+      "canonical": "费用-X",
+      "variants": [
+        "费用-X",
+        "花费减X"
+      ]
+    },
+    {
+      "canonical": "行动费-X",
+      "variants": [
+        "行动费-X",
+        "减X行动花费"
+      ]
+    },
+    {
+      "canonical": "+X/+Y",
+      "variants": [
+        "+X/+Y",
+        "加X加Y",
+        "上升X",
+        "下降X"
+      ]
+    },
+    {
+      "canonical": "获得词条",
+      "variants": [
+        "获得X",
+        "具有X"
+      ]
+    },
+    {
+      "canonical": "失去词条",
+      "variants": [
+        "失去X",
+        "移除X词条"
+      ]
+    },
+    {
+      "canonical": "召唤",
+      "variants": [
+        "召唤",
+        "加入支援阵线"
+      ]
+    },
+    {
+      "canonical": "从牌库加入手牌",
+      "variants": [
+        "检索",
+        "从牌库将…加入手牌"
+      ]
+    },
+    {
+      "canonical": "洗入牌库",
+      "variants": [
+        "洗入牌库",
+        "洗入卡组"
+      ]
+    },
+    {
+      "canonical": "压制X回合",
+      "variants": [
+        "压制X回合"
+      ]
+    },
+    {
+      "canonical": "抑制",
+      "variants": [
+        "抑制"
+      ]
+    },
+    {
+      "canonical": "修复 / 恢复已损失防御力",
+      "variants": [
+        "修复",
+        "恢复X点已损失的防御力"
+      ]
+    },
+    {
+      "canonical": "撤退",
+      "variants": [
+        "撤退"
+      ]
+    },
+    {
+      "canonical": "复制",
+      "variants": [
+        "复制"
+      ]
+    },
+    {
+      "canonical": "开发",
+      "variants": [
+        "开发"
+      ]
+    },
+    {
+      "canonical": "研发",
+      "variants": [
+        "研发"
+      ]
+    },
+    {
+      "canonical": "抉择",
+      "variants": [
+        "抉择"
+      ]
+    },
+    {
+      "canonical": "再次行动",
+      "variants": [
+        "再次行动",
+        "额外攻击",
+        "类似奋战"
+      ]
+    },
+    {
+      "canonical": "反击伤害",
+      "variants": [
+        "反击伤害",
+        "反击"
+      ]
+    },
+    {
+      "canonical": "基础防御力",
+      "variants": [
+        "基础防御力"
+      ]
+    },
+    {
+      "canonical": "累计计数",
+      "variants": [
+        "累计",
+        "共计"
+      ]
+    },
+    {
+      "canonical": "奇数/偶数费用",
+      "variants": [
+        "奇数牌",
+        "偶数牌"
+      ]
+    }
+  ],
+  "conditions": [
+    {
+      "canonical": "若…",
+      "variants": [
+        "若",
+        "如果"
+      ]
+    },
+    {
+      "canonical": "…后",
+      "variants": [
+        "…后",
+        "…时"
+      ]
+    },
+    {
+      "canonical": "…前",
+      "variants": [
+        "…前",
+        "…时"
+      ]
+    },
+    {
+      "canonical": "不少于N",
+      "variants": [
+        "不少于N",
+        "不小于N",
+        "至少N"
+      ]
+    },
+    {
+      "canonical": "大于",
+      "variants": [
+        "大于",
+        "超过"
+      ]
+    },
+    {
+      "canonical": "等于",
+      "variants": [
+        "等于",
+        "正好"
+      ]
+    },
+    {
+      "canonical": "每个己方回合首次",
+      "variants": [
+        "每回合首次",
+        "每个友方回合首次",
+        "一回合一次"
+      ]
+    }
+  ],
+  "durations": [
+    {
+      "canonical": "本回合",
+      "variants": [
+        "本回合"
+      ]
+    },
+    {
+      "canonical": "永久",
+      "variants": [
+        "永久"
+      ]
+    },
+    {
+      "canonical": "本局游戏",
+      "variants": [
+        "本局游戏",
+        "全局"
+      ]
+    },
+    {
+      "canonical": "本次在场",
+      "variants": [
+        "本次在场",
+        "在场期间"
+      ]
+    },
+    {
+      "canonical": "持续X回合",
+      "variants": [
+        "持续X回合"
+      ]
+    },
+    {
+      "canonical": "下个己方回合开始后",
+      "variants": [
+        "下个己方回合开始后",
+        "后续第X回合"
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "bad": "指挥点 / 指挥点槽",
+      "good": "资源 / 资源槽",
+      "note": "旧术语"
+    },
+    {
+      "bad": "卡组",
+      "good": "牌库",
+      "note": ""
+    },
+    {
+      "bad": "花费",
+      "good": "费用",
+      "note": ""
+    },
+    {
+      "bad": "死亡",
+      "good": "阵亡",
+      "note": ""
+    },
+    {
+      "bad": "加X加Y",
+      "good": "+X/+Y",
+      "note": ""
+    },
+    {
+      "bad": "k / 0k / 1k",
+      "good": "费用 / 行动费",
+      "note": "数字缩写"
+    },
+    {
+      "bad": "X伤 / 打X",
+      "good": "造成X点伤害",
+      "note": ""
+    },
+    {
+      "bad": "回手",
+      "good": "返回手牌",
+      "note": ""
+    },
+    {
+      "bad": "除外",
+      "good": "移除",
+      "note": ""
+    },
+    {
+      "bad": "移出对局",
+      "good": "移除（暂时移出时写“暂时移除”）",
+      "note": "与“移除”区分"
+    },
+    {
+      "bad": "上场 / 放置",
+      "good": "部署 / 召唤",
+      "note": ""
+    },
+    {
+      "bad": "指向",
+      "good": "以…为对象 / 所选",
+      "note": ""
+    },
+    {
+      "bad": "对战",
+      "good": "主动攻击后 / 受到攻击后",
+      "note": ""
+    },
+    {
+      "bad": "检索",
+      "good": "从牌库将…加入手牌",
+      "note": ""
+    },
+    {
+      "bad": "洗入卡组",
+      "good": "洗入牌库",
+      "note": ""
+    },
+    {
+      "bad": "临时指挥点",
+      "good": "本回合获得的资源（可超过资源槽）",
+      "note": ""
+    },
+    {
+      "bad": "本局游戏，一回合一次",
+      "good": "本局游戏；这个效果1回合只能使用1次",
+      "note": "两个限制分开写"
+    },
+    {
+      "bad": "不小于N",
+      "good": "不少于N",
+      "note": ""
+    },
+    {
+      "bad": "再追加N点",
+      "good": "再造成N点伤害",
+      "note": ""
+    },
+    {
+      "bad": "可再次行动（类似奋战）",
+      "good": "可以再次行动（与奋战不冲突）",
+      "note": "类比不是规则"
+    },
+    {
+      "bad": "行动前",
+      "good": "主动攻击前（伤害结算前）",
+      "note": ""
+    },
+    {
+      "bad": "受到伤害前",
+      "good": "受到伤害后 / 伤害结算前",
+      "note": "按实际结算点选"
+    },
+    {
+      "bad": "基础防御力加1",
+      "good": "基础防御力+1",
+      "note": ""
+    },
+    {
+      "bad": "反击伤害加1",
+      "good": "反击伤害+1",
+      "note": ""
+    },
+    {
+      "bad": "被守护目标",
+      "good": "被守护的友方单位",
+      "note": ""
+    },
+    {
+      "bad": "恢复一点",
+      "good": "恢复1点",
+      "note": ""
+    },
+    {
+      "bad": "共计恢复不小于3次",
+      "good": "累计恢复不少于3次",
+      "note": ""
+    },
+    {
+      "bad": "奇数牌",
+      "good": "初始费用为奇数的牌",
+      "note": ""
+    },
+    {
+      "bad": "与奋战不冲突",
+      "good": "与奋战可以同时生效",
+      "note": ""
+    },
+    {
+      "bad": "初始花费/最终花费",
+      "good": "初始费用/最终费用",
+      "note": ""
+    }
+  ],
+  "kards_phrases": [
+    {
+      "source": "本局游戏，一回合一次",
+      "issue": "限制混写",
+      "canonical": "本局游戏；这个效果1回合只能使用1次"
+    },
+    {
+      "source": "对敌方总部造成不小于3点伤害时，再追加2点",
+      "issue": "条件/追加",
+      "canonical": "敌方总部受到不少于3点伤害后，再造成2点伤害"
+    },
+    {
+      "source": "每个友方回合首次有友方单位攻击敌方总部时，其可再次行动（类似奋战）",
+      "issue": "首次/类比",
+      "canonical": "每个己方回合首次有己方单位攻击敌方总部后，那个单位可以再次行动（与奋战不冲突）"
+    },
+    {
+      "source": "每个友方回合友方单位首次对敌方总部造成伤害时，获得两个临时指挥点（不超过指挥点槽）",
+      "issue": "首次/旧术语",
+      "canonical": "每个己方回合首次有己方单位对敌方总部造成伤害后，获得2点本回合资源（不超过资源槽）"
+    },
+    {
+      "source": "每个友方回合首次友方单位行动前，使他在本回合具有减1行动花费和加1攻击力",
+      "issue": "行动前/旧术语",
+      "canonical": "每个己方回合首次有己方单位主动攻击前，那个单位行动费-1、攻击力+1"
+    },
+    {
+      "source": "每个敌方回合友方单位首次受到伤害前，友方总部与此友方单位加1防御力",
+      "issue": "受到伤害前",
+      "canonical": "每个敌方回合首次有己方单位受到伤害后，己方总部和那个单位防御力+1"
+    },
+    {
+      "source": "敌方总部受到不小于3伤害时，友方总部加3防御力",
+      "issue": "条件",
+      "canonical": "敌方总部受到不少于3点伤害后，己方总部防御力+3"
+    },
+    {
+      "source": "打出6张奇数牌后抽取，在本局游戏剩下时间里你的所有奇数牌花费减1",
+      "issue": "奇数/花费",
+      "canonical": "本局打出6张初始费用为奇数的牌后，抽1张牌；此后己方初始费用为奇数的牌费用-1"
+    },
+    {
+      "source": "友方被守护目标每回合开始时，恢复一点已经损失的防御力（被两个守护可以叠加）共计恢复不小于3次后，友方总部加4防御力",
+      "issue": "目标/累计",
+      "canonical": "每个己方回合开始后，被守护的友方单位恢复1点已损失的防御力（每有一个守护来源可叠加）；累计恢复不少于3次后，己方总部防御力+4"
+    },
+    {
+      "source": "若本局己方已部署或加入不少于3个守护单位",
+      "issue": "累计计数",
+      "canonical": "若本局己方已部署或加入不少于3个具有守护的单位"
+    },
+    {
+      "source": "不消耗冲击",
+      "issue": "规则补充",
+      "canonical": "不消耗冲击"
+    },
+    {
+      "source": "与奋战不冲突",
+      "issue": "规则补充",
+      "canonical": "与奋战可以同时生效"
+    }
+  ],
+  "engine_ops": [
+    "become_trigger_unit",
+    "become_veteran",
+    "breach",
+    "cancel_action",
+    "choose_effect",
+    "create_card",
+    "damage",
+    "destroy",
+    "develop",
+    "discard",
+    "draw",
+    "equip",
+    "fight",
+    "forbid_deploy",
+    "forbid_play",
+    "gain_hq_defense",
+    "gain_kredits",
+    "grant_ability",
+    "grant_action",
+    "grant_keyword",
+    "grant_order_target_reward",
+    "grant_unit_class",
+    "heal",
+    "if_destroyed",
+    "if_drawn",
+    "if_killed",
+    "intel",
+    "liberate",
+    "lose_kredits",
+    "modify_cards",
+    "modify_hand_cost",
+    "modify_incoming_damage",
+    "modify_kredit_slots",
+    "modify_operation_cost",
+    "modify_play_cost",
+    "modify_player_counter",
+    "modify_stacks",
+    "modify_stats",
+    "move_unit",
+    "noop",
+    "pin",
+    "prepare_counter",
+    "redirect_attack",
+    "remove",
+    "remove_abilities",
+    "remove_extrinsic_stats",
+    "remove_hand",
+    "remove_keyword",
+    "repair",
+    "research",
+    "reset_operations",
+    "reshuffle_zones",
+    "retreat",
+    "return_to_hand",
+    "salvage_copy",
+    "schedule",
+    "search_deck",
+    "set_attack",
+    "set_attack_limit",
+    "set_combat_damage_multiplier",
+    "set_combat_priority",
+    "set_player_counter",
+    "set_stacks",
+    "shuffle_into_deck",
+    "summon",
+    "summon_from_deck",
+    "summon_origin",
+    "suppress",
+    "swap_position",
+    "swap_stats",
+    "take_control",
+    "tax_opponent_plays",
+    "temporarily_remove",
+    "transfer_card",
+    "transform",
+    "trigger_death",
+    "trigger_evolution",
+    "unequip",
+    "unit_limit"
+  ]
+}
